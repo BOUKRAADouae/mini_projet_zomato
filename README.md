@@ -2,13 +2,13 @@
 
 
 
-Mini-projet Data Analyst, \*\*Groupe 16 : Restauration\*\*
+Mini-projet Data Analyst,: Restauration\*\*
 
-Année universitaire 2026-2027, encadré par \*\*MIRI Taha-Amine\*\*
+Année universitaire 2026-2027
 
 
 
-\*\*Étudiantes :\*\* Douae BAYA, Douae BOUKRAA
+\*\*Étudiante :\*\* Douae BOUKRAA
 
 
 
