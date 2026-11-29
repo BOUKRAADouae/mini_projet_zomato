@@ -56,10 +56,6 @@ Après nettoyage, 7 403 restaurants notés sont conservés (les restaurants avec
 
 \- `zomato.csv` : données
 
-\- `compte\_rendu\_GRP16.pdf` : compte rendu complet
-
-\- `Ce qui distingue les restaurants les mieux notés (1).pptx` : présentation
-
 \- `fig0\_descriptif.png` à `fig5\_leviers.png` : graphiques produits par le notebook
 
 
