@@ -33,7 +33,6 @@ gamme de prix, note moyenne, nombre de votes, etc.).
 Après nettoyage, 7 403 restaurants notés sont conservés (les restaurants avec une note de 0 ne sont pas notés).
 
 
-
 \## Questions de la mission
 
 
