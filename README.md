@@ -2,13 +2,13 @@
 
 
 
-Mini-projet Data Analyst, \*\*Groupe 16 : Restauration\*\*
+Mini-projet Data Analyst,: Restauration\*\*
 
-Année universitaire 2026-2027, encadré par \*\*MIRI Taha-Amine\*\*
+Année universitaire 2026-2027
 
 
 
-\*\*Étudiantes :\*\* Douae BAYA, Douae BOUKRAA
+\*\*Étudiante :\*\* Douae BOUKRAA
 
 
 
@@ -33,7 +33,6 @@ gamme de prix, note moyenne, nombre de votes, etc.).
 Après nettoyage, 7 403 restaurants notés sont conservés (les restaurants avec une note de 0 ne sont pas notés).
 
 
-
 \## Questions de la mission
 
 
@@ -55,10 +54,6 @@ Après nettoyage, 7 403 restaurants notés sont conservés (les restaurants avec
 \- `mini\_projet.ipynb` : notebook (nettoyage, analyses et graphiques)
 
 \- `zomato.csv` : données
-
-\- `compte\_rendu\_GRP16.pdf` : compte rendu complet
-
-\- `Ce qui distingue les restaurants les mieux notés (1).pptx` : présentation
 
 \- `fig0\_descriptif.png` à `fig5\_leviers.png` : graphiques produits par le notebook
 
